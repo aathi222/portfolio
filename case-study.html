@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b5598" />
+    <link rel="icon" type="image/png" href="/assets/logo.png" />
+    <title>Case Study — Aathidyavarman R</title>
+    <meta
+      name="description"
+      content="UI/UX Case Study by Aathidyavarman R — UI/UX & Web Designer."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="dr-cs-body">
+    <a class="skip-link" href="#cs-main">Skip to case study</a>
+
+    <!-- Top Reading Progress Bar -->
+    <div class="dr-progress-track" aria-hidden="true">
+      <div class="dr-progress-fill" id="dr-progress"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="brand" aria-label="Back to portfolio home">
+          <img class="brand-logo" src="/assets/logo.png" alt="Aathidyavarman R logo" />
+          <span class="brand-text">
+            <span class="brand-name">Aathidyavarman R</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="/#uiux-work">Projects</a>
+          <a href="/#live-sites">Live Websites</a>
+          <a href="/#capabilities">What I Do</a>
+          <a href="/#brand-work">Brand &amp; Logos</a>
+          <a
+            href="https://unsplash.com/@aathidyavarman"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Unsplash ↗
+          </a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            href="/assets/Aathidyavarman-R-Senior-UIUX-Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-sm btn-outline"
+          >
+            Resume ↗
+          </a>
+          <a class="btn btn-sm btn-primary" href="/#contact">Contact</a>
+
+          <button
+            type="button"
+            class="icon-btn mobile-menu-btn"
+            id="mobile-menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            aria-label="Open navigation menu"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M4 7h16M4 12h16M4 17h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-drawer" id="mobile-drawer" hidden>
+        <nav aria-label="Mobile navigation">
+          <a href="/#uiux-work">Projects</a>
+          <a href="/#live-sites">Live Websites</a>
+          <a href="/#capabilities">What I Do</a>
+          <a href="/#brand-work">Brand &amp; Logos</a>
+          <a
+            href="https://unsplash.com/@aathidyavarman"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Unsplash ↗
+          </a>
+          <div class="mobile-drawer-actions">
+            <a
+              href="/assets/Aathidyavarman-R-Senior-UIUX-Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-sm btn-outline"
+            >
+              Resume ↗
+            </a>
+            <a class="btn btn-sm btn-primary" href="/#contact">Contact</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Fixed Left Table of Contents (Desktop >= 1340px) -->
+    <aside class="dr-toc-aside" aria-label="Case study contents">
+      <a href="/#uiux-work" class="dr-toc-back">← All projects</a>
+
+      <div class="dr-toc-group">
+        <span class="dr-toc-label">CONTENTS</span>
+        <nav class="dr-toc-nav" aria-label="Sections">
+          <a href="#intro" class="dr-toc-link is-active" data-section="intro">Intro</a>
+          <a href="#overview" class="dr-toc-link" data-section="overview">Overview</a>
+          <a href="#challenge" class="dr-toc-link" data-section="challenge">Challenge</a>
+          <a href="#principles" class="dr-toc-link" data-section="principles">Principles</a>
+          <a href="#process" class="dr-toc-link" data-section="process">Process</a>
+          <a href="#solution" class="dr-toc-link" data-section="solution">Design Solution</a>
+          <a href="#outcome" class="dr-toc-link" data-section="outcome">Outcome</a>
+        </nav>
+      </div>
+
+      <div class="dr-toc-utils">
+        <a href="#outcome">Jump to outcome ↓</a>
+        <a href="#intro">Back to top ↑</a>
+      </div>
+    </aside>
+
+    <main id="cs-main" class="dr-cs-main">
+      <!-- 00. Intro & Hero + Laptop Frame -->
+      <section class="dr-section dr-hero" id="intro" data-toc-section="intro">
+        <div class="dr-container">
+          <div class="dr-kicker-row">
+            <a href="/#uiux-work" class="dr-mobile-back">← All projects</a>
+            <span class="dr-kicker" id="cs-kicker">WEB UI/UX · CASE STUDY</span>
+          </div>
+
+          <h1 class="dr-hero-title" id="cs-title">Loading Case Study...</h1>
+
+          <div class="dr-hero-split">
+            <p class="dr-hero-lead" id="cs-summary"></p>
+
+            <div class="dr-meta-grid">
+              <div class="dr-meta-item">
+                <span>Role</span>
+                <strong id="cs-role"></strong>
+              </div>
+              <div class="dr-meta-item">
+                <span>Scope</span>
+                <strong id="cs-scope"></strong>
+              </div>
+              <div class="dr-meta-item">
+                <span>Toolkit</span>
+                <strong id="cs-tools"></strong>
+              </div>
+              <div class="dr-meta-item">
+                <span>Key Outcome</span>
+                <strong id="cs-top-impact"></strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="dr-laptop-stage">
+            <div class="dr-laptop-bezel">
+              <div class="dr-laptop-screen">
+                <img id="cs-hero-image" src="" alt="" />
+              </div>
+            </div>
+            <div class="dr-laptop-lip" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 01. Overview (In Brief) -->
+      <section class="dr-section" id="overview" data-toc-section="overview">
+        <div class="dr-container dr-editorial-split">
+          <div class="dr-side-label">In brief</div>
+          <div class="dr-editorial-body">
+            <h2 class="dr-editorial-heading" id="cs-brief-heading"></h2>
+            <p class="dr-editorial-prose" id="cs-ux-approach"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02. Challenge (Tinted Band) -->
+      <section class="dr-section dr-band" id="challenge" data-toc-section="challenge">
+        <div class="dr-container dr-editorial-split">
+          <div class="dr-side-label">The problem</div>
+          <div class="dr-editorial-body">
+            <h2 class="dr-editorial-heading">The hard part</h2>
+            <p class="dr-editorial-prose" id="cs-problem"></p>
+
+            <div class="dr-pain-list" id="cs-pain-points"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03. Principles (3-Column Top-Bordered Grid) -->
+      <section class="dr-section" id="principles" data-toc-section="principles">
+        <div class="dr-container">
+          <div class="dr-section-intro">
+            <div class="dr-side-label">Principles</div>
+            <h2 class="dr-editorial-heading">Three principles behind every screen.</h2>
+          </div>
+
+          <div class="dr-three-grid" id="cs-principles-grid"></div>
+        </div>
+      </section>
+
+      <!-- 04. Process (4-Step Grid) -->
+      <section class="dr-section dr-band" id="process" data-toc-section="process">
+        <div class="dr-container">
+          <div class="dr-section-intro">
+            <div class="dr-side-label">The process</div>
+            <h2 class="dr-editorial-heading">How the work came together.</h2>
+          </div>
+
+          <div class="dr-four-grid" id="cs-process-grid"></div>
+        </div>
+      </section>
+
+      <!-- 05. Design Solution -->
+      <section class="dr-section" id="solution" data-toc-section="solution">
+        <div class="dr-container dr-editorial-split">
+          <div class="dr-side-label">Design solution</div>
+          <div class="dr-editorial-body">
+            <h2 class="dr-editorial-heading">Interface &amp; system execution</h2>
+            <p class="dr-editorial-prose" id="cs-solution"></p>
+
+            <div id="cs-pdf-wrap" hidden>
+              <a
+                id="cs-pdf-link"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-sm btn-outline"
+              >
+                View Full Presentation PDF ↗
+              </a>
+            </div>
+
+            <div class="dr-video-wrap" id="cs-video-wrap" hidden>
+              <div class="dr-video-frame">
+                <video
+                  id="cs-video"
+                  controls
+                  playsinline
+                  preload="metadata"
+                  poster=""
+                ></video>
+              </div>
+              <p class="dr-media-caption" id="cs-video-caption"></p>
+            </div>
+
+            <div class="dr-browser-shot" id="cs-solution-shot">
+              <div class="dr-browser-bar" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <img id="cs-solution-image" src="" alt="" />
+            </div>
+
+            <div class="dr-gallery-grid" id="cs-gallery" hidden></div>
+
+            <div class="dr-deliverables-block">
+              <span class="mono-label">DELIVERABLES</span>
+              <ul class="tag-list accent" id="cs-deliverables"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06. Outcome (Tinted Band + Numbered Delivered List + Reflection + Next/Prev) -->
+      <section class="dr-section dr-band" id="outcome" data-toc-section="outcome">
+        <div class="dr-container">
+          <div class="dr-editorial-split dr-outcome-top">
+            <div class="dr-side-label">The outcome</div>
+            <div class="dr-editorial-body">
+              <h2 class="dr-editorial-heading">What shipped, and why it matters.</h2>
+
+              <div class="dr-delivered-wrap">
+                <span class="mono-label">DELIVERED</span>
+                <div class="dr-delivered-list" id="cs-outcomes-detail"></div>
+              </div>
+
+              <div class="dr-reflection-box">
+                <span class="mono-label accent-label">WHAT I TOOK FROM IT</span>
+                <p id="cs-reflection"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Next Project + Prev / All Projects Nav -->
+          <div class="dr-project-nav">
+            <a href="#" class="dr-next-card" id="cs-next-link">
+              <div class="dr-next-copy">
+                <span class="mono-label accent-label">NEXT PROJECT</span>
+                <h3 id="cs-next-title">Next Case Study</h3>
+                <p id="cs-next-summary"></p>
+                <span class="dr-next-cta">Continue reading →</span>
+              </div>
+              <div class="dr-next-thumb">
+                <img id="cs-next-image" src="" alt="" />
+              </div>
+            </a>
+
+            <div class="dr-prev-all-bar">
+              <a href="#" class="dr-prev-link" id="cs-prev-link">← Previous project</a>
+              <a href="/#uiux-work" class="dr-all-link">All projects</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- End CTA Strip -->
+      <section class="dr-section dr-end-cta">
+        <div class="dr-container dr-end-inner">
+          <div>
+            <p class="mono-label accent-label">LET'S COLLABORATE</p>
+            <h2>Have a product or website challenge? Let’s make it simpler.</h2>
+          </div>
+          <div class="dr-end-actions">
+            <a href="mailto:aathivarman4@gmail.com" class="btn btn-primary">aathivarman4@gmail.com ↗</a>
+            <a href="/assets/Aathidyavarman-R-Senior-UIUX-Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              View Resume ↗
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 Aathidyavarman R · UI/UX &amp; Web Designer</p>
+        <div class="footer-links">
+          <a href="/">Home</a>
+          <a href="/#uiux-work">All Case Studies</a>
+          <a href="/#live-sites">Live Websites</a>
+          <a href="#intro">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/case-study.js"></script>
+  </body>
+</html>
