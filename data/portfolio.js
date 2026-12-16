@@ -670,7 +670,80 @@ export const PORTFOLIO_DATA = {
   ],
 
   /**
-   * 02. CO-EQUAL PRIMARY FOCUS — Live Websites Designed (with Studio Mockup Images)
+   * 02. FEATURED PRODUCT — Self-Initiated & Shipped Web App (HueFont)
+   */
+  huefont: {
+    id: "huefont",
+    name: "HueFont",
+    domain: "huefont.in",
+    url: "https://www.huefont.in/",
+    badge: "LIVE PRODUCT · DESIGNED & DEVELOPED",
+    headline: "Every font and colour on any website—measured from the rendered page.",
+    subheadline:
+      "A free visual brand-inspector web app I designed and built end-to-end. Paste any public URL and HueFont opens it in a real headless browser to extract rendered typefaces, type scale, coverage-weighted colour palettes, logos, and ready-to-paste code tokens.",
+    role: "Product Design & Full-Stack Development",
+    stack: ["Next.js", "TypeScript", "Fastify API", "Playwright", "GSAP", "CSS & Tailwind Tokens"],
+    features: [
+      {
+        title: "Rendered Fonts",
+        detail: "Detects Google, Adobe, self-hosted & system typefaces actually rendering on screen with every active weight.",
+      },
+      {
+        title: "Measured Type Scale",
+        detail: "Captures computed font size, weight, line-height & letter-spacing across headings, body, links & buttons.",
+      },
+      {
+        title: "Coverage-Weighted Palette",
+        detail: "Ranks colours by visible page area, merges near-identical shades & preserves the site's own CSS variable names.",
+      },
+      {
+        title: "One-Click Brand Kit ZIP",
+        detail: "Exports palette.css, palette.tailwind.css, palette.json, typography.css, fonts.json & extracted SVGs/logos.",
+      },
+    ],
+    previewFonts: {
+      family: "Plus Jakarta Sans",
+      source: "Google Fonts · Weights 300 to 800",
+      weights: [300, 400, 600, 800],
+    },
+    previewPalette: [
+      { hex: "#FAFAFA", share: 41, flex: 4.1, label: "Background" },
+      { hex: "#0B5598", share: 24, flex: 2.4, label: "Primary" },
+      { hex: "#081C5A", share: 18, flex: 1.8, label: "Deep" },
+      { hex: "#10B981", share: 9, flex: 0.9, label: "Status" },
+      { hex: "#111111", share: 8, flex: 0.8, label: "Ink" },
+    ],
+    previewTypeScale: [
+      { role: "H1", spec: "3.85rem · 700", px: 28 },
+      { role: "H2", spec: "2.35rem · 600", px: 20 },
+      { role: "Body", spec: "1rem · 400", px: 14 },
+    ],
+    exportSamples: [
+      {
+        key: "css",
+        label: "palette.css",
+        code: `:root {\n  --background: #FAFAFA;\n  --primary: #0B5598;\n  --deep: #081C5A;\n  --accent: #10B981;\n  --ink: #111111;\n}`,
+      },
+      {
+        key: "tailwind",
+        label: "Tailwind",
+        code: `@theme {\n  --color-background: #FAFAFA;\n  --color-primary: #0B5598;\n  --color-deep: #081C5A;\n  --color-accent: #10B981;\n  --color-ink: #111111;\n}`,
+      },
+      {
+        key: "json",
+        label: "JSON tokens",
+        code: `{\n  "background": { "hex": "#FAFAFA", "share": 0.41 },\n  "primary":    { "hex": "#0B5598", "share": 0.24 },\n  "deep":       { "hex": "#081C5A", "share": 0.18 },\n  "accent":     { "hex": "#10B981", "share": 0.09 }\n}`,
+      },
+      {
+        key: "type",
+        label: "typography.css",
+        code: `.h1 {\n  font-family: "Plus Jakarta Sans", sans-serif;\n  font-size: 62px;\n  font-weight: 700;\n  line-height: 1.08;\n}`,
+      },
+    ],
+  },
+
+  /**
+   * 03. CO-EQUAL PRIMARY FOCUS — Live Websites Designed (with Studio Mockup Images)
    */
   liveWebsites: [
     {

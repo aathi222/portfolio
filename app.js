@@ -78,6 +78,229 @@ function setupLoader() {
   }
 }
 
+function buildHueFontMark() {
+  const ns = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(ns, "svg");
+  svg.setAttribute("width", "32");
+  svg.setAttribute("height", "32");
+  svg.setAttribute("viewBox", "0 0 32 32");
+  svg.setAttribute("aria-hidden", "true");
+  svg.classList.add("huefont-mark-svg");
+
+  const bg = document.createElementNS(ns, "rect");
+  bg.setAttribute("x", "0.75");
+  bg.setAttribute("y", "0.75");
+  bg.setAttribute("width", "30.5");
+  bg.setAttribute("height", "30.5");
+  bg.setAttribute("rx", "8");
+  bg.setAttribute("fill", "#0a0a0a");
+  svg.appendChild(bg);
+
+  const bars = [
+    { x: "6", y: "6", height: "20", fill: "#ffffff" },
+    { x: "11.5", y: "9", height: "17", fill: "#bdbdbd" },
+    { x: "17", y: "12", height: "14", fill: "#7a7a7a" },
+    { x: "22.5", y: "15", height: "11", fill: "#4a4a4a" },
+  ];
+
+  bars.forEach((b) => {
+    const rect = document.createElementNS(ns, "rect");
+    rect.setAttribute("x", b.x);
+    rect.setAttribute("y", b.y);
+    rect.setAttribute("width", "4");
+    rect.setAttribute("height", b.height);
+    rect.setAttribute("rx", "1");
+    rect.setAttribute("fill", b.fill);
+    svg.appendChild(rect);
+  });
+
+  return svg;
+}
+
+function showToast(message) {
+  const toast = document.getElementById("toast");
+  if (!toast) return;
+  toast.textContent = message;
+  toast.hidden = false;
+  clearTimeout(showToast.timer);
+  showToast.timer = setTimeout(() => {
+    toast.hidden = true;
+  }, 2400);
+}
+
+function renderHueFont() {
+  const container = document.getElementById("huefont-showcase");
+  const hf = PORTFOLIO_DATA.huefont;
+  if (!container || !hf) return;
+
+  container.innerHTML = "";
+
+  const topCta = document.getElementById("huefont-top-cta");
+  if (topCta) topCta.href = hf.url;
+
+  const card = createEl("div", "huefont-card reveal");
+
+  // Left column: Product story, features, stack & CTA
+  const story = createEl("div", "huefont-story");
+
+  const brandRow = createEl("div", "huefont-brand-row");
+  const logoWrap = createEl("div", "huefont-logo-lockup");
+  const wordmark = createEl("span", "huefont-wordmark");
+  const wHue = createEl("strong", "", "Hue");
+  const wFont = createEl("span", "", "Font");
+  wordmark.append(wHue, wFont);
+  logoWrap.append(buildHueFontMark(), wordmark);
+
+  const livePill = createEl("span", "huefont-live-pill");
+  livePill.append(createEl("span", "live-dot"), createEl("span", "", hf.domain));
+  brandRow.append(logoWrap, livePill);
+
+  const headline = createEl("h3", "huefont-headline", hf.headline);
+  const sub = createEl("p", "huefont-sub", hf.subheadline);
+
+  const stackList = createEl("div", "huefont-stack-list");
+  hf.stack.forEach((tech) => stackList.appendChild(createEl("span", "huefont-stack-chip", tech)));
+
+  const featureGrid = createEl("div", "huefont-features-grid");
+  hf.features.forEach((feat) => {
+    const item = createEl("div", "huefont-feature-item");
+    item.append(
+      createEl("h4", "huefont-feature-title", feat.title),
+      createEl("p", "huefont-feature-desc", feat.detail)
+    );
+    featureGrid.appendChild(item);
+  });
+
+  const actions = createEl("div", "huefont-actions");
+  const visitBtn = createEl("a", "btn btn-primary", "Try HueFont Live ↗");
+  visitBtn.href = hf.url;
+  visitBtn.target = "_blank";
+  visitBtn.rel = "noopener noreferrer";
+  actions.append(
+    visitBtn,
+    createEl("span", "huefont-role-note", hf.role)
+  );
+
+  story.append(brandRow, headline, sub, stackList, featureGrid, actions);
+
+  // Right column: Interactive dark inspector window mockup
+  const preview = createEl("div", "huefont-preview");
+
+  const bar = createEl("div", "huefont-preview-bar");
+  const dots = createEl("div", "huefont-dots");
+  dots.setAttribute("aria-hidden", "true");
+  dots.append(createEl("span"), createEl("span"), createEl("span"));
+  const urlBar = createEl("span", "huefont-url-pill", "huefont.in/inspect");
+  const modeTag = createEl("span", "huefont-mode-tag", "COMPUTED DOM");
+  bar.append(dots, urlBar, modeTag);
+
+  const bento = createEl("div", "huefont-bento");
+
+  // Fonts mini card
+  const fontsCard = createEl("div", "huefont-mini-card");
+  fontsCard.append(
+    createEl("span", "huefont-mini-label", "Fonts"),
+    createEl("div", "huefont-specimen-name", hf.previewFonts.family),
+    createEl("div", "huefont-mini-meta", hf.previewFonts.source)
+  );
+  const weightsRow = createEl("div", "huefont-weights-row");
+  hf.previewFonts.weights.forEach((w) => {
+    const aa = createEl("span", "", "Aa");
+    aa.style.fontWeight = String(w);
+    weightsRow.appendChild(aa);
+  });
+  fontsCard.appendChild(weightsRow);
+
+  // Type scale mini card
+  const scaleCard = createEl("div", "huefont-mini-card");
+  scaleCard.appendChild(createEl("span", "huefont-mini-label", "Type scale"));
+  const scaleList = createEl("ul", "huefont-scale-list");
+  hf.previewTypeScale.forEach((row) => {
+    const li = createEl("li", "huefont-scale-row");
+    const sample = createEl("span", "huefont-scale-role", row.role);
+    sample.style.fontSize = `${row.px}px`;
+    sample.style.fontWeight = row.role === "Body" ? "400" : "700";
+    li.append(sample, createEl("span", "huefont-scale-spec", row.spec));
+    scaleList.appendChild(li);
+  });
+  scaleCard.appendChild(scaleList);
+
+  bento.append(fontsCard, scaleCard);
+
+  // Proportional palette card
+  const paletteCard = createEl("div", "huefont-mini-card huefont-palette-card");
+  const palHead = createEl("div", "huefont-mini-head");
+  palHead.append(
+    createEl("span", "huefont-mini-label", "Coverage-Weighted Palette"),
+    createEl("span", "huefont-mini-meta", "5 merged tokens")
+  );
+  const swatchStrip = createEl("div", "huefont-palette-strip");
+  const swatchMeta = createEl("div", "huefont-palette-legend");
+  hf.previewPalette.forEach((c) => {
+    const seg = createEl("span", "huefont-palette-seg");
+    seg.style.backgroundColor = c.hex;
+    seg.style.flexGrow = String(c.flex);
+    seg.title = `${c.hex} (${c.share}%)`;
+    swatchStrip.appendChild(seg);
+
+    const legendItem = createEl("span", "huefont-legend-chip");
+    const dot = createEl("span", "huefont-legend-dot");
+    dot.style.backgroundColor = c.hex;
+    legendItem.append(dot, createEl("span", "", `${c.hex} · ${c.share}%`));
+    swatchMeta.appendChild(legendItem);
+  });
+  paletteCard.append(palHead, swatchStrip, swatchMeta);
+
+  // Interactive code export card
+  const exportCard = createEl("div", "huefont-mini-card huefont-export-card");
+  const exportHead = createEl("div", "huefont-export-head");
+  const tabList = createEl("div", "huefont-export-tabs");
+  tabList.setAttribute("role", "tablist");
+  tabList.setAttribute("aria-label", "HueFont export format preview");
+
+  const copyBtn = createEl("button", "huefont-copy-btn", "Copy");
+  copyBtn.type = "button";
+
+  const codePre = createEl("pre", "huefont-export-code");
+  const codeEl = createEl("code", "", hf.exportSamples[0].code);
+  codePre.appendChild(codeEl);
+
+  let currentSample = hf.exportSamples[0];
+
+  hf.exportSamples.forEach((sample, idx) => {
+    const tabBtn = createEl("button", `huefont-export-tab${idx === 0 ? " is-active" : ""}`, sample.label);
+    tabBtn.type = "button";
+    tabBtn.setAttribute("role", "tab");
+    tabBtn.setAttribute("aria-selected", String(idx === 0));
+    tabBtn.addEventListener("click", () => {
+      currentSample = sample;
+      codeEl.textContent = sample.code;
+      tabList.querySelectorAll(".huefont-export-tab").forEach((btn) => {
+        const active = btn === tabBtn;
+        btn.classList.toggle("is-active", active);
+        btn.setAttribute("aria-selected", String(active));
+      });
+    });
+    tabList.appendChild(tabBtn);
+  });
+
+  copyBtn.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(currentSample.code);
+      showToast(`Copied ${currentSample.label} snippet`);
+    } catch {
+      showToast(`Selected ${currentSample.label}`);
+    }
+  });
+
+  exportHead.append(tabList, copyBtn);
+  exportCard.append(exportHead, codePre);
+
+  preview.append(bar, bento, paletteCard, exportCard);
+  card.append(story, preview);
+  container.appendChild(card);
+}
+
 function renderCaseStudies() {
   const grid = document.getElementById("case-studies-grid");
   grid.innerHTML = "";
@@ -308,22 +531,14 @@ function setupMobileDrawer() {
 }
 
 function setupInteractions() {
-  const toast = document.getElementById("toast");
-  let toastTimer;
-
   document.getElementById("copy-email-btn").addEventListener("click", async () => {
     const email = PORTFOLIO_DATA.profile.email;
     try {
       await navigator.clipboard.writeText(email);
-      toast.textContent = `Copied ${email}`;
+      showToast(`Copied ${email}`);
     } catch {
-      toast.textContent = `Email: ${email}`;
+      showToast(`Email: ${email}`);
     }
-    toast.hidden = false;
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => {
-      toast.hidden = true;
-    }, 2400);
   });
 }
 
@@ -363,6 +578,7 @@ function init() {
   });
   renderHero();
   renderCaseStudies();
+  renderHueFont();
   renderLiveWebsites();
   renderCapabilities();
   renderBrandWorks();
