@@ -7,6 +7,19 @@ function createEl(tag, className, text) {
   return el;
 }
 
+function renderNumberedList(id, items) {
+  const list = document.getElementById(id);
+  list.innerHTML = "";
+  items.forEach((item, i) => {
+    const row = createEl("div", "dr-delivered-row");
+    row.append(
+      createEl("span", "dr-deliv-num", String(i + 1).padStart(2, "0")),
+      createEl("p", "", item)
+    );
+    list.appendChild(row);
+  });
+}
+
 function getSlugFromUrl() {
   const params = new URLSearchParams(window.location.search);
   const querySlug = params.get("slug");
@@ -153,20 +166,18 @@ function renderCaseStudy() {
   delivUl.innerHTML = "";
   study.deliverables.forEach((d) => delivUl.appendChild(createEl("li", "", d)));
 
-  // Outcome numbered delivered list
-  const outcomesList = document.getElementById("cs-outcomes-detail");
-  outcomesList.innerHTML = "";
-  (study.outcomesDetail || study.impact).forEach((item, i) => {
-    const row = createEl("div", "dr-delivered-row");
-    row.append(
-      createEl("span", "dr-deliv-num", String(i + 1).padStart(2, "0")),
-      createEl("p", "", item)
-    );
-    outcomesList.appendChild(row);
-  });
+  // Outcome: numbered delivered list, then next steps and/or a reflection
+  if (study.outcomeHeadline) {
+    document.getElementById("cs-outcome-heading").textContent = study.outcomeHeadline;
+  }
+  renderNumberedList("cs-outcomes-detail", study.outcomesDetail || study.impact);
 
-  document.getElementById("cs-reflection").textContent =
-    study.reflection || study.impact.join(" · ");
+  const nextSteps = study.nextSteps || [];
+  document.getElementById("cs-next-steps-wrap").hidden = nextSteps.length === 0;
+  renderNumberedList("cs-next-steps", nextSteps);
+
+  document.getElementById("cs-reflection-box").hidden = !study.reflection;
+  document.getElementById("cs-reflection").textContent = study.reflection || "";
 
   // Next / Previous project navigation
   const nextLink = document.getElementById("cs-next-link");
