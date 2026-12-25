@@ -144,6 +144,8 @@ button {
 .section {
   position: relative;
   padding-block: clamp(3.5rem, 6vw, 5.5rem);
+  /* Keep the section label clear of the fixed header on menu jumps */
+  scroll-margin-top: calc(6.25rem - clamp(3.5rem, 6vw, 5.5rem));
 }
 
 .section-bordered {
@@ -2116,6 +2118,7 @@ button {
 
 .dr-section {
   padding-block: clamp(3.75rem, 7vw, 6.25rem);
+  scroll-margin-top: calc(6.25rem - clamp(3.75rem, 7vw, 6.25rem));
 }
 
 .dr-band {

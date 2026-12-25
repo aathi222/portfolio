@@ -2,6 +2,18 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/assets/Aathidyavarman-R-Resume.pdf",
+      "destination": "/assets/Aathidyavarman-R-Senior-UIUX-Resume.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/assets/Aathidyavarman-R-Resume-2026.pdf",
+      "destination": "/assets/Aathidyavarman-R-Senior-UIUX-Resume.pdf",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/work/:slug",

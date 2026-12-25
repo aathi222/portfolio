@@ -10,11 +10,11 @@ export const PORTFOLIO_DATA = {
     name: "Aathidyavarman R",
     initials: "AR",
     role: "UI/UX & Web Designer",
-    experienceYears: "4 Years",
+    experienceYears: "Nearly 5 Years",
     availability: "",
     headline: "Turning ideas into meaningful digital experiences.",
     subheadline:
-      "UI/UX & Web Designer with 4 years of experience crafting user-centric interfaces, scalable Figma design systems, and live conversion-focused websites.",
+      "UI/UX & Web Designer with nearly 5 years of experience crafting user-centric interfaces, scalable Figma design systems, and live conversion-focused websites.",
     email: "aathivarman4@gmail.com",
     behanceUrl: "https://www.behance.net/aathidyavarman",
   },
@@ -94,7 +94,7 @@ export const PORTFOLIO_DATA = {
         "When designing for high-value remote services, reassurance is the product. Putting real proof—live site photos and clear guarantees—at the center of the layout removes hesitation faster than any marketing copy.",
       deliverables: ["UX Strategy", "Information Architecture", "Visual Direction", "Responsive Web UI", "Interactive Prototype"],
       toolsUsed: ["Figma", "Photoshop", "Prototyping"],
-      image: "/assets/behance/preventing-heritage-home-website-uiux-design.jpg",
+      image: "/assets/behance/preventing-heritage-home-website-uiux-design.webp",
       behanceUrl: "https://www.behance.net/gallery/258781629/Preventing-Heritage-Home-Website-UIUX-Design",
     },
     {
@@ -167,34 +167,34 @@ export const PORTFOLIO_DATA = {
         "Healthcare products succeed when both sides win clarity. Patients don't think in hospital rosters—they think 'when can I see her?'—while doctors need effortless control to keep those slots accurate in real time.",
       deliverables: ["Web & Mobile UX", "Doctor Discovery", "4-Layer Booking Flow", "Real-Time Admin Portal", "Telehealth Integration"],
       toolsUsed: ["Figma", "Interactive Prototyping", "UX Research"],
-      image: "/assets/case-studies/healthhub/cover.png",
+      image: "/assets/case-studies/healthhub/cover.webp",
       gallery: [
         {
-          src: "/assets/case-studies/healthhub/context.png",
+          src: "/assets/case-studies/healthhub/context.webp",
           caption: "01 · Multi-venue context: Online Consults, Kauvery Hospital & Apollo Clinic",
         },
         {
-          src: "/assets/case-studies/healthhub/challenge.png",
+          src: "/assets/case-studies/healthhub/challenge.webp",
           caption: "02 · The Challenge: replacing 9-hour manual WhatsApp coordination threads",
         },
         {
-          src: "/assets/case-studies/healthhub/journey.png",
+          src: "/assets/case-studies/healthhub/journey.webp",
           caption: "03 · Remote family journey map from discovery to Google Meet consultation",
         },
         {
-          src: "/assets/case-studies/healthhub/booking-anatomy.png",
+          src: "/assets/case-studies/healthhub/booking-anatomy.webp",
           caption: "04 · Anatomy of the 4-layer booking window: Mode, Day, Time & Commit",
         },
         {
-          src: "/assets/case-studies/healthhub/telehealth.png",
+          src: "/assets/case-studies/healthhub/telehealth.webp",
           caption: "05 · Automated Google Calendar & hangoutsMeet link pipeline upon payment",
         },
         {
-          src: "/assets/case-studies/healthhub/admin-scheduling.png",
+          src: "/assets/case-studies/healthhub/admin-scheduling.webp",
           caption: "06 · Clinic admin system for rule-based time slots & scoped venue blocking",
         },
         {
-          src: "/assets/case-studies/healthhub/assistant.png",
+          src: "/assets/case-studies/healthhub/assistant.webp",
           caption: "07 · Future AI assistant concept answering clinic fees & venue timings live",
         },
       ],
@@ -270,26 +270,26 @@ export const PORTFOLIO_DATA = {
         "SaaS productivity tools succeed when power controls feel effortless. Explaining what each toggle does directly under the switch removed setup confusion and sharpened the product's MVP.",
       deliverables: ["User Research", "Information Architecture", "SaaS Web UI", "Settings & Call Rules", "Interactive Prototypes"],
       toolsUsed: ["Figma", "Interactive Prototyping", "Usability Testing"],
-      image: "/assets/case-studies/belme-saas/chat-hero.jpg",
+      image: "/assets/case-studies/belme-saas/chat-hero.webp",
       gallery: [
         {
-          src: "/assets/case-studies/belme-saas/dashboard-calls.jpg",
+          src: "/assets/case-studies/belme-saas/dashboard-calls.webp",
           caption: "01 · Unified Home workspace combining incoming call activity with live conversation pane",
         },
         {
-          src: "/assets/case-studies/belme-saas/group-chat.jpg",
+          src: "/assets/case-studies/belme-saas/group-chat.webp",
           caption: "02 · Three-pane Group Chat workspace with member roles & shared media summary",
         },
         {
-          src: "/assets/case-studies/belme-saas/settings-laptop.jpg",
+          src: "/assets/case-studies/belme-saas/settings-laptop.webp",
           caption: "03 · Belme Settings: Silent Call ring delay, Auto Sleep & Caller Popup controls",
         },
         {
-          src: "/assets/case-studies/belme-saas/working-hours.png",
+          src: "/assets/case-studies/belme-saas/working-hours.webp",
           caption: "04 · Day-by-day Work Hours rules & automated message response scheduling",
         },
         {
-          src: "/assets/case-studies/belme-saas/events-list.png",
+          src: "/assets/case-studies/belme-saas/events-list.webp",
           caption: "05 · Integrated Events & appointment list inside the unified SaaS shell",
         },
       ],
@@ -439,22 +439,22 @@ export const PORTFOLIO_DATA = {
         "Users open a payment app with two clear goals: pay someone fast, or make sure no upcoming bill is missed. Removing noise and surfacing subscriptions beside contacts makes daily money management feel effortless.",
       deliverables: ["Fintech UX Flows", "Mobile UI Design", "Subscription UX", "Iconography", "Interactive Prototype"],
       toolsUsed: ["Figma", "Illustrator", "Prototyping"],
-      image: "/assets/case-studies/smartpay-app/hero-phone.jpg",
+      image: "/assets/case-studies/smartpay-app/hero-phone.webp",
       gallery: [
         {
-          src: "/assets/case-studies/smartpay-app/screens-overview.jpg",
+          src: "/assets/case-studies/smartpay-app/screens-overview.webp",
           caption: "01 · Complete Smartpay mobile UI suite: Home, Send Money, History, Profile & Subscriptions",
         },
         {
-          src: "/assets/case-studies/smartpay-app/send-money-flow.jpg",
+          src: "/assets/case-studies/smartpay-app/send-money-flow.webp",
           caption: "02 · Send Money & UPI flow: contact search, dynamic numeric keypad & receipt confirmation",
         },
         {
-          src: "/assets/case-studies/smartpay-app/subscription-flow.jpg",
+          src: "/assets/case-studies/smartpay-app/subscription-flow.webp",
           caption: "03 · Subscription page with upcoming renewal alert, spend insight & 1-tap payment",
         },
         {
-          src: "/assets/case-studies/smartpay-app/search-flow.jpg",
+          src: "/assets/case-studies/smartpay-app/search-flow.webp",
           caption: "04 · Quick Search tags for Netflix Premium, Loan Payment, Mobile Recharge & FASTag",
         },
       ],
@@ -530,31 +530,31 @@ export const PORTFOLIO_DATA = {
         "Audio apps live and die by how quickly they disappear once the music starts. High-contrast playback controls and predictable 3-tab navigation let the listener stay in the mood.",
       deliverables: ["Mobile UI/UX", "Dark-Mode Design System", "Motion Walkthrough Video", "Playlist & Player Flows"],
       toolsUsed: ["Figma", "Premiere Pro", "Photoshop"],
-      image: "/assets/case-studies/music-app/hero.jpg",
+      image: "/assets/case-studies/music-app/hero.webp",
       video: {
         src: "/assets/case-studies/music-app/video.mp4",
-        poster: "/assets/case-studies/music-app/hero.jpg",
+        poster: "/assets/case-studies/music-app/hero.webp",
         caption: "Interactive prototype walkthrough — navigating genre cards, Explore search, Now Playing controls, and Your Library playlists.",
       },
       gallery: [
         {
-          src: "/assets/case-studies/music-app/splash.jpg",
+          src: "/assets/case-studies/music-app/splash.webp",
           caption: "01 · Minimal dark-teal Splash Screen establishing visual tone",
         },
         {
-          src: "/assets/case-studies/music-app/auth.jpg",
+          src: "/assets/case-studies/music-app/auth.webp",
           caption: "02 · Streamlined Signup & Login views with single-tap Google auth",
         },
         {
-          src: "/assets/case-studies/music-app/home-search.jpg",
+          src: "/assets/case-studies/music-app/home-search.webp",
           caption: "03 · Home genre tiles, Continue Listening & Explore recent search grid",
         },
         {
-          src: "/assets/case-studies/music-app/now-playing.jpg",
+          src: "/assets/case-studies/music-app/now-playing.webp",
           caption: "04 · Distraction-free Now Playing player with timer & shuffle controls",
         },
         {
-          src: "/assets/case-studies/music-app/playlists.jpg",
+          src: "/assets/case-studies/music-app/playlists.webp",
           caption: "05 · Your Library with recent listening cards & scannable playlist rows",
         },
       ],
@@ -641,7 +641,7 @@ export const PORTFOLIO_DATA = {
           caption: "02 · User Journey Map highlighting stall search, photo clarity & checkout pain points",
         },
         {
-          src: "/assets/case-studies/food-delivery-app/storyboard.jpg",
+          src: "/assets/case-studies/food-delivery-app/storyboard.webp",
           caption: "03 · Big-picture storyboard illustrating busy everyday ordering scenarios",
         },
         {
@@ -756,7 +756,7 @@ export const PORTFOLIO_DATA = {
       description:
         "Playful, conversion-focused web experience showcasing signature combos, franchise opportunities, and store locations across Chennai.",
       highlights: ["Visual Storytelling", "Menu & Franchise Flow", "Mobile Responsive"],
-      mockupImage: "/assets/mockups/tea-talkies-mockup.png",
+      mockupImage: "/assets/mockups/tea-talkies-mockup.webp",
     },
     {
       id: "spectrum-energies",
@@ -768,7 +768,7 @@ export const PORTFOLIO_DATA = {
       description:
         "Clean sustainability website featuring an interactive solar savings calculator, turnkey EPC solutions, and commercial inquiry funnels.",
       highlights: ["Solar Calculator UX", "Clean Grid Hierarchy", "Lead Funnel"],
-      mockupImage: "/assets/mockups/spectrum-energies-mockup.png",
+      mockupImage: "/assets/mockups/spectrum-energies-mockup.webp",
     },
     {
       id: "vishnumaya-direct",
@@ -780,7 +780,7 @@ export const PORTFOLIO_DATA = {
       description:
         "Accessible service portal guiding visitors cleanly through traditional offerings, rituals, and direct consultation booking.",
       highlights: ["Guided Service Discovery", "Clear Navigation", "Accessible Typography"],
-      mockupImage: "/assets/mockups/vishnumaya-direct-mockup.png",
+      mockupImage: "/assets/mockups/vishnumaya-direct-mockup.webp",
     },
     {
       id: "srj-energy",
@@ -792,7 +792,7 @@ export const PORTFOLIO_DATA = {
       description:
         "Product-forward corporate web experience presenting high-performance lithium-ion battery packs and intelligent BMS technology for EVs.",
       highlights: ["Technical Storytelling", "Product Showcase", "B2B Lead Flow"],
-      mockupImage: "/assets/mockups/srj-energy-mockup.png",
+      mockupImage: "/assets/mockups/srj-energy-mockup.webp",
     },
     {
       id: "airmatics",
@@ -804,7 +804,7 @@ export const PORTFOLIO_DATA = {
       description:
         "Structured B2B product website showcasing pulse-plasma air sanitizing technologies and industrial compressor systems.",
       highlights: ["Product Catalog UX", "Clear Spec Hierarchy", "Conversion CTAs"],
-      mockupImage: "/assets/mockups/airmatics-mockup.png",
+      mockupImage: "/assets/mockups/airmatics-mockup.webp",
     },
     {
       id: "innorec",
@@ -816,7 +816,7 @@ export const PORTFOLIO_DATA = {
       description:
         "Authoritative engineering website presenting turnkey residential, commercial, and industrial construction capabilities.",
       highlights: ["Trust-Focused Layout", "Service Architecture", "Responsive Design"],
-      mockupImage: "/assets/mockups/innorec-mockup.png",
+      mockupImage: "/assets/mockups/innorec-mockup.webp",
     },
   ],
 
@@ -942,11 +942,11 @@ export const PORTFOLIO_DATA = {
       palette: ["#D41F34", "#000000", "#FFFFFF", "#FEE2E5"],
       typography: "Inter (Light — Bold)",
       deliverables: ["Logo System", "Brand Guidelines v1.0", "Visiting Card Mockups"],
-      coverImage: "/assets/safegrey-card-red.jpg",
+      coverImage: "/assets/safegrey-card-red.webp",
       pdfUrl: "/assets/pdfs/safegrey-brand-guidelines.pdf",
       galleryImages: [
-        { src: "/assets/safegrey-card-red.jpg", caption: "SafeGrey Crimson & Charcoal Business Card" },
-        { src: "/assets/safegrey-card-dark.jpg", caption: "SafeGrey Dark & Light Card Lockups" },
+        { src: "/assets/safegrey-card-red.webp", caption: "SafeGrey Crimson & Charcoal Business Card" },
+        { src: "/assets/safegrey-card-dark.webp", caption: "SafeGrey Dark & Light Card Lockups" },
       ],
     },
     {
@@ -961,12 +961,12 @@ export const PORTFOLIO_DATA = {
       palette: ["#F37021", "#161616", "#FFFFFF"],
       typography: "Custom Brush Script + Geometric Sans",
       deliverables: ["Primary Logo Mark", "Brand Story Presentation", "Light Board Signage"],
-      coverImage: "/assets/satz-logo-primary.png",
+      coverImage: "/assets/satz-logo-primary.webp",
       pdfUrl: "/assets/pdfs/satz-brand-presentation.pdf",
       galleryImages: [
-        { src: "/assets/satz-logo-primary.png", caption: "Satz Dance Studio Primary Logo" },
-        { src: "/assets/satz-brand-story.png", caption: "Symbolism: S-A-T-Z, Tamil 'ச' & Nataraja Form" },
-        { src: "/assets/satz-lightboard.jpg", caption: "Storefront Light Board Signage Mockup" },
+        { src: "/assets/satz-logo-primary.webp", caption: "Satz Dance Studio Primary Logo" },
+        { src: "/assets/satz-brand-story.webp", caption: "Symbolism: S-A-T-Z, Tamil 'ச' & Nataraja Form" },
+        { src: "/assets/satz-lightboard.webp", caption: "Storefront Light Board Signage Mockup" },
       ],
     },
     {
@@ -981,11 +981,11 @@ export const PORTFOLIO_DATA = {
       palette: ["#2D7A78", "#38BDF8", "#18181B", "#FFFFFF"],
       typography: "Editorial Serif + Condensed Display",
       deliverables: ["Brand Logo", "Campaign Poster", "Retail Visuals"],
-      coverImage: "/assets/behance/style-spot-brand-identity.jpg",
+      coverImage: "/assets/behance/style-spot-brand-identity.webp",
       behanceUrl: "https://www.behance.net/gallery/209680787/Style-Spot-Brand-Identity",
       galleryImages: [
         {
-          src: "/assets/behance/style-spot-brand-identity.jpg",
+          src: "/assets/behance/style-spot-brand-identity.webp",
           caption: "Style Spot Retail Campaign & Brand Identity",
         },
       ],
